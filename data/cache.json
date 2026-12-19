@@ -84,16 +84,135 @@
       "side": "t"
     },
     {
-      "title": "Boost",
-      "grenade": "molotov",
-      "preview": "./assets/images/lineups/cache/m_boost_0.webp",
+      "title": "Instant Garaż",
+      "grenade": "smoke",
+      "preview": "./assets/images/lineups/cache/s_instant_garaz_0.webp",
+      "side": "ct",
+      "spawns": [
+        {
+          "title": "Spawn #1",
+          "images": [
+            "./assets/images/lineups/cache/s_instant_garaz_2.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_3.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_1.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść w prawo, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "run"
+          }
+        },
+        {
+          "title": "Spawn #2",
+          "images": [
+            "./assets/images/lineups/cache/s_instant_garaz_4.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_5.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_1.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść w prawo, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "run"
+          }
+        },
+        {
+          "title": "Spawn #3",
+          "images": [
+            "./assets/images/lineups/cache/s_instant_garaz_6.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_7.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_1.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść w prawo, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "run"
+          }
+        },
+        {
+          "title": "Spawn #4",
+          "images": [
+            "./assets/images/lineups/cache/s_instant_garaz_8.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_9.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_1.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść w prawo, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "run"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Garaż",
+      "grenade": "smoke",
+      "preview": "./assets/images/lineups/cache/s_garaz_0.webp",
       "images": [
-        "./assets/images/lineups/cache/mid_2.webp",
-        "./assets/images/lineups/cache/m_boost_1.webp"
+        "./assets/images/lineups/cache/mid_3.webp",
+        "./assets/images/lineups/cache/s_garaz_1.webp"
       ],
       "throw": {
         "mouse": "left-click",
-        "action": "jump"
+        "action": "run"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Boost",
+      "grenade": "molotov",
+      "preview": "./assets/images/lineups/cache/m_boost_0.webp",
+      "spawns": [
+        {
+          "title": "Sposób #1",
+          "images": [
+            "./assets/images/lineups/cache/mid_2.webp",
+            "./assets/images/lineups/cache/m_boost_1.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Sposób #2",
+          "images": [
+            "./assets/images/lineups/cache/mid_4.webp",
+            "./assets/images/lineups/cache/m_boost_2.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "keys": [
+              "A"
+            ],
+            "action": "run"
+          }
+        }
+      ],
+      "side": "ct"
+    },
+    {
+      "title": "Boost",
+      "grenade": "he",
+      "preview": "./assets/images/lineups/cache/h_boost_0.webp",
+      "images": [
+        "./assets/images/lineups/cache/mid_5.webp",
+        "./assets/images/lineups/cache/h_boost_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "crouch"
       },
       "side": "ct"
     }

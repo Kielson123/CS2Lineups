@@ -342,7 +342,7 @@
       "grenade": "flash",
       "preview": "./assets/images/lineups/anubis/f_b_site_2.webp",
       "images": [
-        "./assets/images/lineups/anubis/bsite_2.webp",
+        "./assets/images/lineups/anubis/bsite_1.webp",
         "./assets/images/lineups/anubis/f_b_site_3.webp"
       ],
       "throw": {
