@@ -153,6 +153,19 @@
         "mouse": "left-click"
       },
       "side": "ct"
+    },
+    {
+      "title": "Long",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/dust2/f_long_6.webp",
+      "images": [
+        "./assets/images/lineups/dust2/car_1.webp",
+        "./assets/images/lineups/dust2/f_long_7.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "ct"
     }
   ],
   "Mid": [
@@ -212,6 +225,20 @@
         "action": "jump"
       },
       "side": "ct"
+    },
+    {
+      "title": "CT Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/dust2/f_ct_mid_0.webp",
+      "images": [
+        "./assets/images/lineups/dust2/mid_2.webp",
+        "./assets/images/lineups/dust2/f_ct_mid_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "t"
     }
   ],
   "Bombsite-B": [
