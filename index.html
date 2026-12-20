@@ -4,18 +4,54 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kielson's CS2 Lineups</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('cs2_lineups_theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
     <link rel="stylesheet" href="./assets/css/main.css">
 </head>
 <body>
     <header class="site-header">
         <div class="header-content">
             <a href="./index.html" class="brand-title">
-                Kielson's <span>CS2 Lineups</span>
+                <span class="brand-name">Kielson's</span>
+                <span class="brand-tag">CS2 Lineups</span>
             </a>
+            <div class="header-controls">
+                <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Przełącz motyw" aria-pressed="false" title="Przełącz na tryb jasny">
+                    <svg class="theme-icon icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="theme-icon icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <span class="theme-toggle-text">Jasny</span>
+                </button>
+            </div>
         </div>
     </header>
 
     <main>
+        <div class="page-section-bar">
+            <h1 class="page-section-title">Wybierz mapę</h1>
+        </div>
         <section class="maps-grid">
             <a href="./map.html?map=ancient" class="map-card">
                 <div class="map-card-img-wrapper">
@@ -129,6 +165,7 @@
         </section>
     </main>
 
+    <script src="./assets/js/theme.js"></script>
     <script src="./assets/js/index.js"></script>
 </body>
 </html>

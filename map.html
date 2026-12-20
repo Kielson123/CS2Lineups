@@ -4,31 +4,66 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CS2 Lineups</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('cs2_lineups_theme');
+                if (saved === 'light' || saved === 'dark') {
+                    document.documentElement.setAttribute('data-theme', saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
     <link rel="stylesheet" href="./assets/css/main.css">
 </head>
 <body>
     <header class="site-header">
         <div class="header-content">
-            <a href="./index.html" class="nav-back">← Wszystkie mapy</a>
-            <h1 class="brand-title" id="header-map-title">CS2 Lineups</h1>
-            <div class="view-toggle-wrapper">
-                <div class="view-toggle" id="view-toggle" role="group" aria-label="Wybór trybu wyświetlania">
-                    <button type="button" class="view-toggle-btn active" data-mode="standard" id="btn-mode-standard" title="Tryb standardowy (karty z zakładkami)">
-                        <svg class="toggle-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
-                            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
-                            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
-                            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
-                        </svg>
-                        <span class="toggle-text">Kafelki</span>
-                    </button>
-                    <button type="button" class="view-toggle-btn" data-mode="browse" id="btn-mode-browse" title="Tryb przeglądania (rozłożone w jednym ciągu)">
-                        <svg class="toggle-icon" viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-                            <path d="M3 5h18v2H3V5zm0 6h18v2H3v-2zm0 6h18v2H3v-2z"></path>
-                        </svg>
-                        <span class="toggle-text">Przeglądanie</span>
-                    </button>
+            <div class="header-left">
+                <a href="./index.html" class="nav-back">← Mapy</a>
+                <span class="header-divider" aria-hidden="true"></span>
+                <h1 class="brand-title map-page-title" id="header-map-title">CS2 Lineups</h1>
+            </div>
+            <div class="header-controls">
+                <div class="view-toggle-wrapper">
+                    <div class="view-toggle" id="view-toggle" role="group" aria-label="Wybór trybu wyświetlania">
+                        <button type="button" class="view-toggle-btn active" data-mode="standard" id="btn-mode-standard" title="Tryb standardowy (karty z zakładkami)">
+                            <svg class="toggle-icon" viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+                                <rect x="3" y="3" width="8" height="8"></rect>
+                                <rect x="13" y="3" width="8" height="8"></rect>
+                                <rect x="13" y="13" width="8" height="8"></rect>
+                                <rect x="3" y="13" width="8" height="8"></rect>
+                            </svg>
+                            <span class="toggle-text">Kafelki</span>
+                        </button>
+                        <button type="button" class="view-toggle-btn" data-mode="browse" id="btn-mode-browse" title="Tryb przeglądania (rozłożone w jednym ciągu)">
+                            <svg class="toggle-icon" viewBox="0 0 24 24" width="15" height="15" fill="currentColor">
+                                <path d="M3 5h18v2.5H3V5zm0 5.75h18v2.5H3v-2.5zm0 5.75h18V19H3v-2.5z"></path>
+                            </svg>
+                            <span class="toggle-text">Przeglądanie</span>
+                        </button>
+                    </div>
                 </div>
+                <button type="button" class="theme-toggle-btn" id="theme-toggle" aria-label="Przełącz motyw" aria-pressed="false" title="Przełącz na tryb jasny">
+                    <svg class="theme-icon icon-sun" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="theme-icon icon-moon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <span class="theme-toggle-text">Jasny</span>
+                </button>
             </div>
         </div>
     </header>
@@ -60,6 +95,7 @@
         <div id="browse-view" class="browse-view" style="display: none;"></div>
     </main>
 
+    <script src="./assets/js/theme.js"></script>
     <script src="./assets/js/map.js"></script>
 </body>
 </html>

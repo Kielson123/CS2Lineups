@@ -385,6 +385,7 @@ function createLineupCard(lineup) {
     const isSpawnLineup = Array.isArray(lineup.spawns) && lineup.spawns.length > 0;
     const card = document.createElement('div');
     const grenadeType = getGrenadeType(lineup.grenade);
+    const grenadeLabel = getGrenadeDisplayLabel(lineup.grenade);
     card.className = `lineup-card ${grenadeType} ${isSpawnLineup ? 'is-instant' : ''}`;
 
     let stepsHtml = '';
@@ -430,13 +431,18 @@ function createLineupCard(lineup) {
 
     const instructionsHtml = renderThrowInstructions(lineup);
 
+    const shortGrenadeLabel = grenadeType === 'he' ? 'HE' : grenadeLabel;
+
     card.innerHTML = `
         <div class="lineup-preview-box">
             <img src="${lineup.preview}" alt="${lineup.title}" class="lineup-preview-img" loading="lazy">
         </div>
         <div class="lineup-card-header">
-            <h2 class="lineup-card-title">${lineup.title}</h2>
-            <span class="lineup-toggle-icon">▼</span>
+            <div class="lineup-card-heading">
+                <span class="grenade-tag ${grenadeType}">${shortGrenadeLabel}</span>
+                <h2 class="lineup-card-title">${lineup.title}</h2>
+            </div>
+            <span class="lineup-toggle-icon" aria-hidden="true">▾</span>
         </div>
         <div class="lineup-details">
             ${stepsHtml}
