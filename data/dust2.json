@@ -244,18 +244,17 @@
       "side": "t"
     },
     {
-      "title": "Site B",
-      "grenade": "molotov",
-      "preview": "./assets/images/lineups/dust2/m_bsite_0.webp",
+      "title": "Lurkowy Site B",
+      "grenade": "smoke",
+      "preview": "./assets/images/lineups/dust2/s_site_b_0.webp",
       "images": [
-        "./assets/images/lineups/dust2/ct_1.webp",
-        "./assets/images/lineups/dust2/m_bsite_1.webp"
+        "./assets/images/lineups/dust2/tunele_2.webp",
+        "./assets/images/lineups/dust2/s_site_b_1.webp"
       ],
       "throw": {
-        "mouse": "left-click",
-        "action": "jump"
+        "mouse": "left-click"
       },
-      "side": "ct"
+      "side": "t"
     },
     {
       "title": "Site B",
@@ -270,6 +269,47 @@
         "action": "jump"
       },
       "side": "t"
+    },
+    {
+      "title": "Site B",
+      "grenade": "molotov",
+      "preview": "./assets/images/lineups/dust2/m_bsite_0.webp",
+      "images": [
+        "./assets/images/lineups/dust2/ct_1.webp",
+        "./assets/images/lineups/dust2/m_bsite_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Tunele",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/dust2/f_tunele_0.webp",
+      "images": [
+        "./assets/images/lineups/dust2/bsite_1.webp",
+        "./assets/images/lineups/dust2/f_tunele_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Site B",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/dust2/f_bsite_2.webp",
+      "images": [
+        "./assets/images/lineups/dust2/ct_2.webp",
+        "./assets/images/lineups/dust2/f_bsite_3.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
     }
   ]
 }

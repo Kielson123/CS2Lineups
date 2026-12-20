@@ -28,6 +28,33 @@
       "side": "t"
     },
     {
+      "title": "Site A",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/cache/f_site_a_4.webp",
+      "images": [
+        "./assets/images/lineups/cache/t_spawn_2.webp",
+        "./assets/images/lineups/cache/f_site_a_5.webp"
+      ],
+      "throw": {
+        "mouse": "right-click"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Site A",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/cache/f_site_a_0.webp",
+      "images": [
+        "./assets/images/lineups/cache/amain_1.webp",
+        "./assets/images/lineups/cache/f_site_a_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click",
+        "action": "crouch"
+      },
+      "side": "t"
+    },
+    {
       "title": "Main A",
       "grenade": "smoke",
       "preview": "./assets/images/lineups/cache/s_main_a_0.webp",
@@ -37,6 +64,19 @@
       ],
       "throw": {
         "mouse": "left-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Site A",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/cache/f_site_a_2.webp",
+      "images": [
+        "./assets/images/lineups/cache/asite_1.webp",
+        "./assets/images/lineups/cache/f_site_a_3.webp"
+      ],
+      "throw": {
+        "mouse": "right-click"
       },
       "side": "ct"
     }
@@ -80,6 +120,20 @@
       ],
       "throw": {
         "mouse": "left-click"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/cache/f_mid_0.webp",
+      "images": [
+        "./assets/images/lineups/cache/garaz_1.webp",
+        "./assets/images/lineups/cache/f_mid_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
       },
       "side": "t"
     },
@@ -142,6 +196,22 @@
           "images": [
             "./assets/images/lineups/cache/s_instant_garaz_8.webp",
             "./assets/images/lineups/cache/s_instant_garaz_9.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_1.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść w prawo, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "run"
+          }
+        },
+        {
+          "title": "Spawn #5",
+          "images": [
+            "./assets/images/lineups/cache/s_instant_garaz_10.webp",
+            "./assets/images/lineups/cache/s_instant_garaz_11.webp",
             "./assets/images/lineups/cache/s_instant_garaz_1.webp"
           ],
           "throw": {
@@ -215,6 +285,20 @@
         "action": "crouch"
       },
       "side": "ct"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/cache/f_mid_2.webp",
+      "images": [
+        "./assets/images/lineups/cache/con_1.webp",
+        "./assets/images/lineups/cache/f_mid_3.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
     }
   ],
   "Bombsite-B": [
@@ -261,7 +345,7 @@
         "mouse": "left-click",
         "action": "jump"
       },
-      "side": "both"
+      "side": "t"
     },
     {
       "title": "Site B",
@@ -288,7 +372,76 @@
         "mouse": "left-click",
         "action": "jump"
       },
-      "side": "both"
+      "side": "t"
+    },
+    {
+      "title": "Site B",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/cache/f_site_b_2.webp",
+      "images": [
+        "./assets/images/lineups/cache/bmain_5.webp",
+        "./assets/images/lineups/cache/f_site_b_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Site B",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/cache/f_site_b_0.webp",
+      "images": [
+        "./assets/images/lineups/cache/bmain_4.webp",
+        "./assets/images/lineups/cache/f_site_b_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
+      "title": "B Main",
+      "grenade": "smoke",
+      "preview": "./assets/images/lineups/cache/s_main_b_0.webp",
+      "images": [
+        "./assets/images/lineups/cache/bsite_1.webp",
+        "./assets/images/lineups/cache/s_b_main_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "run"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "B Main",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/cache/f_main_b_0.webp",
+      "images": [
+        "./assets/images/lineups/cache/bmain_3.webp",
+        "./assets/images/lineups/cache/f_main_b_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "B Main",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/cache/f_main_b_2.webp",
+      "images": [
+        "./assets/images/lineups/cache/bsite_2.webp",
+        "./assets/images/lineups/cache/f_main_b_3.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
     }
   ]
 }

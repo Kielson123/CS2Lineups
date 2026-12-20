@@ -56,6 +56,20 @@
       "side": "t"
     },
     {
+      "title": "Lurkowy Site A",
+      "grenade": "smoke",
+      "preview": "./assets/images/lineups/ancient/s_a_site_0.webp",
+      "images": [
+        "./assets/images/lineups/ancient/amain_4.webp",
+        "./assets/images/lineups/ancient/s_a_site_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "crouchjump"
+      },
+      "side": "t"
+    },
+    {
       "title": "Boost",
       "grenade": "molotov",
       "preview": "./assets/images/lineups/ancient/m_boost_0.webp",
@@ -66,6 +80,19 @@
       "throw": {
         "mouse": "left-click",
         "action": "runjump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Site A",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/ancient/f_a_site_2.webp",
+      "images": [
+        "./assets/images/lineups/ancient/rondo_2.webp",
+        "./assets/images/lineups/ancient/f_a_site_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
       },
       "side": "ct"
     }
@@ -240,6 +267,19 @@
       "side": "t"
     },
     {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/ancient/f_mid_2.webp",
+      "images": [
+        "./assets/images/lineups/ancient/zakret_1.webp",
+        "./assets/images/lineups/ancient/f_mid_3.webp"
+      ],
+      "throw": {
+        "mouse": "both-click"
+      },
+      "side": "t"
+    },
+    {
       "title": "Instant Zakręt",
       "grenade": "smoke",
       "preview": "./assets/images/lineups/ancient/s_instant_zakret_0.webp",
@@ -327,12 +367,43 @@
       "grenade": "molotov",
       "preview": "./assets/images/lineups/ancient/m_zakret_0.webp",
       "images": [
-        "./assets/images/lineups/ancient/m_zakret_1.webp",
-        "./assets/images/lineups/ancient/m_zakret_2.webp"
+        "./assets/images/lineups/ancient/red_room_1.webp",
+        "./assets/images/lineups/ancient/m_zakret_1.webp"
       ],
       "throw": {
         "mouse": "left-click",
         "action": "run"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Zakręt",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/ancient/f_zakret_0.webp",
+      "images": [
+        "./assets/images/lineups/ancient/red_room_2.webp",
+        "./assets/images/lineups/ancient/f_zakret_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "run"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/ancient/f_mid_4.webp",
+      "images": [
+        "./assets/images/lineups/ancient/rondo_1.webp",
+        "./assets/images/lineups/ancient/f_mid_5.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "keys": [
+          "W"
+        ],
+        "action": "jump"
       },
       "side": "ct"
     }
@@ -454,6 +525,19 @@
       "side": "t"
     },
     {
+      "title": "Site B",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/ancient/f_bsite_2.webp",
+      "images": [
+        "./assets/images/lineups/ancient/cave_2.webp",
+        "./assets/images/lineups/ancient/f_bsite_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "t"
+    },
+    {
       "title": "Rampa",
       "grenade": "smoke",
       "preview": "./assets/images/lineups/ancient/s_rampa_0.webp",
@@ -504,12 +588,39 @@
       "grenade": "molotov",
       "preview": "./assets/images/lineups/ancient/m_heaven_0.webp",
       "images": [
-        "./assets/images/lineups/ancient/m_heaven_1.webp",
-        "./assets/images/lineups/ancient/m_heaven_2.webp"
+        "./assets/images/lineups/ancient/bsite_2.webp",
+        "./assets/images/lineups/ancient/m_heaven_1.webp"
       ],
       "throw": {
         "mouse": "both-click",
         "action": "runjump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Cave",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/ancient/f_cave_2.webp",
+      "images": [
+        "./assets/images/lineups/ancient/bsite_1.webp",
+        "./assets/images/lineups/ancient/f_cave_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Cave",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/ancient/f_rampa_0.webp",
+      "images": [
+        "./assets/images/lineups/ancient/bsite_3.webp",
+        "./assets/images/lineups/ancient/f_rampa_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click",
+        "action": "jump"
       },
       "side": "ct"
     }
