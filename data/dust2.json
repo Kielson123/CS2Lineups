@@ -25,7 +25,7 @@
       "throw": {
         "mouse": "left-click"
       },
-      "side": "both"
+      "side": "t"
     },
     {
       "title": "Car",
@@ -166,6 +166,33 @@
         "mouse": "left-click"
       },
       "side": "ct"
+    },
+    {
+      "title": "Short",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/dust2/f_short_0.webp",
+      "images": [
+        "./assets/images/lineups/dust2/ges_1.webp",
+        "./assets/images/lineups/dust2/f_short_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Long",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/dust2/f_long_8.webp",
+      "images": [
+        "./assets/images/lineups/dust2/asite_1.webp",
+        "./assets/images/lineups/dust2/f_long_9.webp"
+      ],
+      "throw": {
+        "mouse": "both-click",
+        "action": "jump"
+      },
+      "side": "ct"
     }
   ],
   "Mid": [
@@ -199,6 +226,33 @@
       "side": "t"
     },
     {
+      "title": "CT Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/dust2/f_ct_mid_0.webp",
+      "images": [
+        "./assets/images/lineups/dust2/mid_2.webp",
+        "./assets/images/lineups/dust2/f_ct_mid_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
+      "title": "CT Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/dust2/f_ct_mid_2.webp",
+      "images": [
+        "./assets/images/lineups/dust2/mid_1.webp",
+        "./assets/images/lineups/dust2/f_ct_mid_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "t"
+    },
+    {
       "title": "Suicide",
       "grenade": "smoke",
       "preview": "./assets/images/lineups/dust2/s_suicide_0.webp",
@@ -227,18 +281,18 @@
       "side": "ct"
     },
     {
-      "title": "CT Mid",
+      "title": "Dolne Tunele",
       "grenade": "flash",
-      "preview": "./assets/images/lineups/dust2/f_ct_mid_0.webp",
+      "preview": "./assets/images/lineups/dust2/f_dolne_0.webp",
       "images": [
-        "./assets/images/lineups/dust2/mid_2.webp",
-        "./assets/images/lineups/dust2/f_ct_mid_1.webp"
+        "./assets/images/lineups/dust2/ct_6.webp",
+        "./assets/images/lineups/dust2/f_dolne_1.webp"
       ],
       "throw": {
-        "mouse": "right-click",
+        "mouse": "left-click",
         "action": "jump"
       },
-      "side": "t"
+      "side": "ct"
     }
   ],
   "Bombsite-B": [
