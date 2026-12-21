@@ -70,6 +70,20 @@
       "side": "t"
     },
     {
+      "title": "Long",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_long_0.webp",
+      "images": [
+        "./assets/images/lineups/inferno/long_3.webp",
+        "./assets/images/lineups/inferno/f_long_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
       "title": "A Site",
       "grenade": "smoke",
       "preview": "./assets/images/lineups/inferno/s_a_site_0.webp",
@@ -80,6 +94,33 @@
       "throw": {
         "mouse": "both-click",
         "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Short",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_short_0.webp",
+      "images": [
+        "./assets/images/lineups/inferno/asite_1.webp",
+        "./assets/images/lineups/inferno/f_short_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Long",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_long_2.webp",
+      "images": [
+        "./assets/images/lineups/inferno/long_4.webp",
+        "./assets/images/lineups/inferno/f_long_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
       },
       "side": "ct"
     }
@@ -186,6 +227,32 @@
           }
         }
       ]
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_mid_0.webp",
+      "images": [
+        "./assets/images/lineups/inferno/long_2.webp",
+        "./assets/images/lineups/inferno/f_mid_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_mid_2.webp",
+      "images": [
+        "./assets/images/lineups/inferno/short_1.webp",
+        "./assets/images/lineups/inferno/f_mid_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "ct"
     }
   ],
   "Bombsite-B": [
@@ -351,6 +418,74 @@
         ]
       },
       "side": "t"
+    },
+    {
+      "title": "Banan",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_banan_2.webp",
+      "images": [
+        "./assets/images/lineups/inferno/banan_2.webp",
+        "./assets/images/lineups/inferno/f_banan_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "run"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Car",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_car_0.webp",
+      "images": [
+        "./assets/images/lineups/inferno/bsite_1.webp",
+        "./assets/images/lineups/inferno/f_car_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Banan",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_banan_0.webp",
+      "images": [
+        "./assets/images/lineups/inferno/sandbagi_1.webp",
+        "./assets/images/lineups/inferno/f_banan_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "B Site",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_b_site_2.webp",
+      "images": [
+        "./assets/images/lineups/inferno/bsite_2.webp",
+        "./assets/images/lineups/inferno/f_b_site_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "B Site",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/inferno/f_b_site_4.webp",
+      "images": [
+        "./assets/images/lineups/inferno/trumny_1.webp",
+        "./assets/images/lineups/inferno/f_b_site_5.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
     }
   ]
 }
