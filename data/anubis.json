@@ -183,6 +183,20 @@
       "side": "t"
     },
     {
+      "title": "Brama",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/anubis/f_brama_0.webp",
+      "images": [
+        "./assets/images/lineups/anubis/mid_8.webp",
+        "./assets/images/lineups/anubis/f_brama_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
       "title": "Schody",
       "grenade": "smoke",
       "preview": "./assets/images/lineups/anubis/s_schody_0.webp",
@@ -224,6 +238,62 @@
       "side": "ct"
     },
     {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/anubis/f_mid_4.webp",
+      "images": [
+        "./assets/images/lineups/anubis/mid_6.webp",
+        "./assets/images/lineups/anubis/f_mid_5.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/anubis/f_mid_6.webp",
+      "images": [
+        "./assets/images/lineups/anubis/mid_6.webp",
+        "./assets/images/lineups/anubis/f_mid_7.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/anubis/f_mid_8.webp",
+      "images": [
+        "./assets/images/lineups/anubis/muzeum_2.webp",
+        "./assets/images/lineups/anubis/f_mid_9.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/anubis/f_mid_10.webp",
+      "images": [
+        "./assets/images/lineups/anubis/kamery_1.webp",
+        "./assets/images/lineups/anubis/f_mid_11.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
       "title": "Woda",
       "grenade": "flash",
       "preview": "./assets/images/lineups/anubis/f_woda_0.webp",
@@ -234,6 +304,34 @@
       "throw": {
         "mouse": "right-click",
         "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Schody",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/anubis/f_schody_0.webp",
+      "images": [
+        "./assets/images/lineups/anubis/mid_7.webp",
+        "./assets/images/lineups/anubis/f_schody_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "run"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Woda",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/anubis/f_woda_2.webp",
+      "images": [
+        "./assets/images/lineups/anubis/asite_2.webp",
+        "./assets/images/lineups/anubis/f_woda_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "runjump"
       },
       "side": "ct"
     }
@@ -347,6 +445,20 @@
       ],
       "throw": {
         "mouse": "right-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Site B",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/anubis/f_site_b_0.webp",
+      "images": [
+        "./assets/images/lineups/anubis/bsite_3.webp",
+        "./assets/images/lineups/anubis/f_site_b_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
       },
       "side": "ct"
     },
