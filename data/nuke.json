@@ -30,6 +30,33 @@
       "side": "t"
     },
     {
+      "title": "Site A",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/nuke/f_site_a_0.webp",
+      "images": [
+        "./assets/images/lineups/nuke/drzwi_1.webp",
+        "./assets/images/lineups/nuke/f_site_a_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Site A",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/nuke/f_site_a_2.webp",
+      "images": [
+        "./assets/images/lineups/nuke/kurnik_1.webp",
+        "./assets/images/lineups/nuke/f_site_a_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "t"
+    },
+    {
       "title": "Drzwi",
       "grenade": "molotov",
       "preview": "./assets/images/lineups/nuke/m_drzwi_0.webp",
@@ -43,7 +70,7 @@
       "side": "ct"
     },
     {
-      "title": "A Site",
+      "title": "Site A",
       "grenade": "flash",
       "preview": "./assets/images/lineups/nuke/f_a_site_0.webp",
       "images": [
@@ -155,6 +182,23 @@
         "action": "run"
       },
       "side": "ct"
+    },
+    {
+      "title": "Outside",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/nuke/f_outside_0.webp",
+      "images": [
+        "./assets/images/lineups/nuke/garaz_1.webp",
+        "./assets/images/lineups/nuke/f_outside_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "keys": [
+          "W"
+        ],
+        "action": "jump"
+      },
+      "side": "ct"
     }
   ],
   "Rampa / Bombsite-B": [
@@ -189,6 +233,20 @@
       "side": "t"
     },
     {
+      "title": "Rampa",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/nuke/f_rampa_0.webp",
+      "images": [
+        "./assets/images/lineups/nuke/rampa_5.webp",
+        "./assets/images/lineups/nuke/f_rampa_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
       "title": "Ciemnia",
       "grenade": "molotov",
       "preview": "./assets/images/lineups/nuke/m_ciemnia_0.webp",
@@ -212,6 +270,33 @@
       "throw": {
         "mouse": "left-click",
         "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Trophy",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/nuke/f_trophy_0.webp",
+      "images": [
+        "./assets/images/lineups/nuke/rampa_4.webp",
+        "./assets/images/lineups/nuke/f_trophy_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Site B",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/nuke/f_site_b_0.webp",
+      "images": [
+        "./assets/images/lineups/nuke/pojedyncze_1.webp",
+        "./assets/images/lineups/nuke/f_site_b_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
       },
       "side": "ct"
     }

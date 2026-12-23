@@ -402,7 +402,7 @@
       "side": "t"
     },
     {
-      "title": "B Main",
+      "title": "Main B",
       "grenade": "smoke",
       "preview": "./assets/images/lineups/cache/s_main_b_0.webp",
       "images": [
@@ -416,7 +416,7 @@
       "side": "ct"
     },
     {
-      "title": "B Main",
+      "title": "Main B",
       "grenade": "flash",
       "preview": "./assets/images/lineups/cache/f_main_b_0.webp",
       "images": [
@@ -430,7 +430,7 @@
       "side": "ct"
     },
     {
-      "title": "B Main",
+      "title": "Main B",
       "grenade": "flash",
       "preview": "./assets/images/lineups/cache/f_main_b_2.webp",
       "images": [

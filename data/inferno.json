@@ -84,7 +84,7 @@
       "side": "t"
     },
     {
-      "title": "A Site",
+      "title": "Site A",
       "grenade": "smoke",
       "preview": "./assets/images/lineups/inferno/s_a_site_0.webp",
       "images": [
@@ -403,7 +403,7 @@
       "side": "t"
     },
     {
-      "title": "B Site",
+      "title": "Site B",
       "grenade": "flash",
       "preview": "./assets/images/lineups/inferno/f_b_site_0.webp",
       "images": [
@@ -460,7 +460,7 @@
       "side": "ct"
     },
     {
-      "title": "B Site",
+      "title": "Site B",
       "grenade": "flash",
       "preview": "./assets/images/lineups/inferno/f_b_site_2.webp",
       "images": [
@@ -474,7 +474,7 @@
       "side": "ct"
     },
     {
-      "title": "B Site",
+      "title": "Site B",
       "grenade": "flash",
       "preview": "./assets/images/lineups/inferno/f_b_site_4.webp",
       "images": [
