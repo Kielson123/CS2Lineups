@@ -43,6 +43,19 @@
       "side": "t"
     },
     {
+      "title": "Decha",
+      "grenade": "smoke",
+      "preview": "./assets/images/lineups/mirage/s_decha_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/palac_2.webp",
+        "./assets/images/lineups/mirage/s_decha_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "t"
+    },
+    {
       "title": "Pod dechą",
       "grenade": "molotov",
       "preview": "./assets/images/lineups/mirage/m_deska_0.webp",
@@ -98,9 +111,248 @@
         "action": "jump"
       },
       "side": "t"
+    },
+    {
+      "title": "Site A",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_site_a_2.webp",
+      "images": [
+        "./assets/images/lineups/mirage/rampa_4.webp",
+        "./assets/images/lineups/mirage/f_site_a_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Rampa",
+      "grenade": "molotov",
+      "preview": "./assets/images/lineups/mirage/m_rampa_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/ct_1.webp",
+        "./assets/images/lineups/mirage/m_rampa_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "run"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Rampa",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_rampa_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/decha_1.webp",
+        "./assets/images/lineups/mirage/f_rampa_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Schody / Site A",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_schody_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/jungla_1.webp",
+        "./assets/images/lineups/mirage/f_schody_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Site A",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_site_a_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/ct_2.webp",
+        "./assets/images/lineups/mirage/f_site_a_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Okno / Jungla",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_jungla_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/ct_3.webp",
+        "./assets/images/lineups/mirage/f_jungla_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "run"
+      },
+      "side": "ct"
     }
   ],
   "Mid": [
+    {
+      "title": "Instant Okno",
+      "grenade": "smoke",
+      "preview": "./assets/images/lineups/mirage/s_instant_okno_0.webp",
+      "side": "t",
+      "spawns": [
+        {
+          "title": "Spawn #1",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_1.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_2.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Spawn #2",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_3.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_4.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Spawn #3",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_5.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_6.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Spawn #4",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_7.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_8.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Spawn #5",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_9.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_10.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Spawn #6",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_11.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_12_1.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_12_2.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść w prawo, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Spawn #7",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_13.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_14_1.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_14_2.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść do tyłu, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Spawn #8",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_15.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_16_1.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_16_2.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść do tyłu, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Spawn #9",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_17.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_18_1.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_18_2.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść do tyłu, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Spawn #10",
+          "images": [
+            "./assets/images/lineups/mirage/s_instant_okno_19.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_20_1.webp",
+            "./assets/images/lineups/mirage/s_instant_okno_20_1.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "info": "po kroku #2 iść do tyłu, aż krok #3",
+            "keys": [
+              "W"
+            ],
+            "action": "jump"
+          }
+        }
+      ]
+    },
     {
       "title": "Okno",
       "grenade": "smoke",
@@ -198,6 +450,102 @@
         "action": "runjump"
       },
       "side": "t"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_mid_2.webp",
+      "images": [
+        "./assets/images/lineups/mirage/tv_1.webp",
+        "./assets/images/lineups/mirage/f_mid_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_mid_4.webp",
+      "images": [
+        "./assets/images/lineups/mirage/mid_4.webp",
+        "./assets/images/lineups/mirage/f_mid_5.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Okno",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_okno_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/mid_3.webp",
+        "./assets/images/lineups/mirage/f_okno_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Mid",
+      "grenade": "smoke",
+      "preview": "./assets/images/lineups/mirage/s_mid_2.webp",
+      "images": [
+        "./assets/images/lineups/mirage/con_1.webp",
+        "./assets/images/lineups/mirage/s_mid_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Rozbicie smoke'a w oknie",
+      "grenade": "he",
+      "preview": "./assets/images/lineups/mirage/h_okno_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/okno_1.webp",
+        "./assets/images/lineups/mirage/h_okno_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "crouchjump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Mid",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_mid_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/okno_1.webp",
+        "./assets/images/lineups/mirage/f_mid_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "crouchjump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Under",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_under_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/con_2.webp",
+        "./assets/images/lineups/mirage/f_under_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click"
+      },
+      "side": "ct"
     }
   ],
   "Bombsite-B": [
@@ -205,15 +553,31 @@
       "title": "Kuchnia",
       "grenade": "smoke",
       "preview": "./assets/images/lineups/mirage/s_kuchnia_0.webp",
-      "images": [
-        "./assets/images/lineups/mirage/apsy_1.webp",
-        "./assets/images/lineups/mirage/s_kuchnia_1.webp"
-      ],
-      "throw": {
-        "mouse": "left-click",
-        "action": "jump"
-      },
-      "side": "t"
+      "side": "t",
+      "spawns": [
+        {
+          "title": "Sposób #1",
+          "images": [
+            "./assets/images/lineups/mirage/apsy_1.webp",
+            "./assets/images/lineups/mirage/s_kuchnia_1.webp"
+          ],
+          "throw": {
+            "mouse": "left-click",
+            "action": "jump"
+          }
+        },
+        {
+          "title": "Sposób #2",
+          "images": [
+            "./assets/images/lineups/mirage/bsite_3.webp",
+            "./assets/images/lineups/mirage/s_kuchnia_2.webp"
+          ],
+          "throw": {
+            "info": "kucając wycelować, a następnie wstać",
+            "mouse": "both-click"
+          }
+        }
+      ]
     },
     {
       "title": "Edward",
@@ -282,6 +646,91 @@
         "mouse": "left-click"
       },
       "side": "t"
+    },
+    {
+      "title": "Kuchnia",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_kuchnia_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/bsite_3.webp",
+        "./assets/images/lineups/mirage/f_kuchnia_1.webp"
+      ],
+      "throw": {
+        "mouse": "both-click",
+        "action": "jump"
+      },
+      "side": "t"
+    },
+    {
+      "title": "Apsy",
+      "grenade": "molotov",
+      "preview": "./assets/images/lineups/mirage/m_apsy_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/bsite_1.webp",
+        "./assets/images/lineups/mirage/m_apsy_1.webp"
+      ],
+      "throw": {
+        "mouse": "left-click",
+        "action": "run"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Apsy",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_apsy_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/balkon_1.webp",
+        "./assets/images/lineups/mirage/f_apsy_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Apsy",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_apsy_2.webp",
+      "images": [
+        "./assets/images/lineups/mirage/van_1.webp",
+        "./assets/images/lineups/mirage/f_apsy_3.webp"
+      ],
+      "throw": {
+        "mouse": "left-click"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Short",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_short_0.webp",
+      "images": [
+        "./assets/images/lineups/mirage/bsite_2.webp",
+        "./assets/images/lineups/mirage/f_short_1.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "keys": [
+          "W"
+        ],
+        "action": "jump"
+      },
+      "side": "ct"
+    },
+    {
+      "title": "Short",
+      "grenade": "flash",
+      "preview": "./assets/images/lineups/mirage/f_short_2.webp",
+      "images": [
+        "./assets/images/lineups/mirage/edward_1.webp",
+        "./assets/images/lineups/mirage/f_short_3.webp"
+      ],
+      "throw": {
+        "mouse": "right-click",
+        "action": "jump"
+      },
+      "side": "ct"
     }
   ]
 }
